@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @Jayachaithanya
 - 👀 I’m interested in CODING
-- 🌱 I’m currently learning PYTHON ADV..
-- 💞️ I’m looking to collaborate on PY
-- 📫 How to reach me: IG: issac_newton_24
+- 🌱 I’m currently learning HACKING
+- 💞️ I’m looking to collaborate on PYTHON
 - 😄 Pronouns: NEVER, EVER, GOD
 - ⚡ Fun fact: Never be alone
 
